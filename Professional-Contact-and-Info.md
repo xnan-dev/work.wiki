@@ -1,6 +1,6 @@
 [![whatsapp](https://github.com/xnan-dev/work/blob/main/logos/whatsapp.jpg?raw=true)](https://web.whatsapp.com/send?phone=5491155790624)
 
-[[![gmail](https://github.com/xnan-dev/work/blob/main/logos/gmail.jpg?raw=true)](mailto:hernan.rancati@gmail.com)
+[![gmail](https://github.com/xnan-dev/work/blob/main/logos/gmail.jpg?raw=true)](mailto:hernan.rancati@gmail.com)
 
 [![telegram](https://github.com/xnan-dev/work/blob/main/logos/telegram.jpg?raw=true)](https://t.me/+ME1pFIqTz4Q5OTYx)
 
