@@ -9,3 +9,4 @@
 [![cv](https://github.com/xnan-dev/work/blob/main/logos/cv.jpg?raw=true)](https://github.com/xnan-dev/work/blob/main/docs/cv-hernan-rancati-latest.pdf)
 
 [![linkedin](https://github.com/xnan-dev/work/blob/main/logos/linkedin.jpg?raw=true)](https://www.linkedin.com/in/hernan-rancati-92641b2/)
+
